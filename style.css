@@ -1,0 +1,45 @@
+body {
+    background-color: #121212;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h1 {
+    color: #00ff88;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 2px solid #00ff88;
+    background-color: #222;
+    color: white;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    background-color: #00ff88;
+    color: #121212;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:disabled {
+    background-color: #555;
+    color: #888;
+    cursor: not-allowed;
+}
+
+#messaggio {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
